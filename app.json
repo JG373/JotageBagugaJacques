@@ -9,7 +9,11 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.SrBaguga.JotageBagugaJacques",
+      "infoPlist": {
+        "NSLocationWhenInUsageDescription":"Este aplicativo precisa acesso a sua localização para mostar sua localização no mapa "
+      }
     },
     "android": {
       "adaptiveIcon": {
